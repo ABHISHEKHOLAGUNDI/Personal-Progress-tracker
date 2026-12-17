@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --bg-app: #08080b;
+  --bg-surface: #101014;
+  --bg-surface-2: #16161c;
+  --bg-surface-hover: #1c1c24;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --text-primary: #f4f4f6;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #a3e635;
+  --accent-bright: #bef264;
+  --accent-muted: rgba(163, 230, 53, 0.14);
+  --accent-foreground: #09090b;
+}
+
+html.light {
+  --bg-app: #f7f8fa;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f1f3f5;
+  --bg-surface-hover: #e9ecef;
+  --border-subtle: rgba(9, 9, 11, 0.09);
+  --border-strong: rgba(9, 9, 11, 0.18);
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --accent: #65a30d;
+  --accent-bright: #84cc16;
+  --accent-muted: rgba(101, 163, 13, 0.12);
+  --accent-foreground: #ffffff;
+}
+
+* {
+  border-color: var(--border-subtle);
+}
+
+html,
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(163, 230, 53, 0.45);
+}
+
+/* Utility classes wired to CSS custom properties */
+.bg-app {
+  background-color: var(--bg-app);
+}
+.bg-surface {
+  background-color: var(--bg-surface);
+}
+.bg-surface-2 {
+  background-color: var(--bg-surface-2);
+}
+.hover-surface:hover {
+  background-color: var(--bg-surface-hover);
+}
+.text-primary {
+  color: var(--text-primary);
+}
+.text-secondary {
+  color: var(--text-secondary);
+}
+.text-muted {
+  color: var(--text-muted);
+}
+.text-accent {
+  color: var(--accent);
+}
+.bg-accent {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+}
+.bg-accent-muted {
+  background-color: var(--accent-muted);
+}
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+.border-strong {
+  border-color: var(--border-strong);
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter {
+  animation: fadeSlideIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}

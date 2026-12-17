@@ -1,0 +1,150 @@
+import {
+  Activity,
+  BarChart3,
+  BookOpen,
+  Briefcase,
+  CalendarDays,
+  CheckSquare,
+  Code2,
+  Cpu,
+  Dumbbell,
+  FolderKanban,
+  GraduationCap,
+  LayoutDashboard,
+  Settings,
+  Utensils,
+  type LucideIcon,
+} from "lucide-react";
+
+export interface NavItem {
+  id: string;
+  label: string;
+  shortLabel: string;
+  href: string;
+  icon: LucideIcon;
+  group: "Core" | "Engineering" | "Health" | "System";
+  shortcut?: string;
+}
+
+export const NAV_ITEMS: NavItem[] = [
+  {
+    id: "overview",
+    label: "Overview",
+    shortLabel: "Home",
+    href: "/",
+    icon: LayoutDashboard,
+    group: "Core",
+    shortcut: "G O",
+  },
+  {
+    id: "academics",
+    label: "College & Academics",
+    shortLabel: "Academics",
+    href: "/academics",
+    icon: GraduationCap,
+    group: "Core",
+    shortcut: "G A",
+  },
+  {
+    id: "dsa",
+    label: "DSA & LeetCode",
+    shortLabel: "DSA",
+    href: "/dsa",
+    icon: Code2,
+    group: "Engineering",
+    shortcut: "G D",
+  },
+  {
+    id: "skills",
+    label: "Programming Skills",
+    shortLabel: "Skills",
+    href: "/skills",
+    icon: Cpu,
+    group: "Engineering",
+  },
+  {
+    id: "courses",
+    label: "Courses & Learning",
+    shortLabel: "Courses",
+    href: "/courses",
+    icon: BookOpen,
+    group: "Engineering",
+  },
+  {
+    id: "projects",
+    label: "Projects",
+    shortLabel: "Projects",
+    href: "/projects",
+    icon: FolderKanban,
+    group: "Engineering",
+    shortcut: "G P",
+  },
+  {
+    id: "career",
+    label: "Career Preparation",
+    shortLabel: "Career",
+    href: "/career",
+    icon: Briefcase,
+    group: "Engineering",
+  },
+  {
+    id: "workouts",
+    label: "Workout Tracker",
+    shortLabel: "Workouts",
+    href: "/workouts",
+    icon: Dumbbell,
+    group: "Health",
+    shortcut: "G W",
+  },
+  {
+    id: "nutrition",
+    label: "Diet & Nutrition",
+    shortLabel: "Diet",
+    href: "/nutrition",
+    icon: Utensils,
+    group: "Health",
+    shortcut: "G N",
+  },
+  {
+    id: "body",
+    label: "Body Progress",
+    shortLabel: "Body",
+    href: "/body",
+    icon: Activity,
+    group: "Health",
+  },
+  {
+    id: "productivity",
+    label: "Productivity & Habits",
+    shortLabel: "Tasks",
+    href: "/productivity",
+    icon: CheckSquare,
+    group: "System",
+    shortcut: "G T",
+  },
+  {
+    id: "analytics",
+    label: "Analytics",
+    shortLabel: "Analytics",
+    href: "/analytics",
+    icon: BarChart3,
+    group: "System",
+  },
+  {
+    id: "calendar",
+    label: "Calendar",
+    shortLabel: "Calendar",
+    href: "/calendar",
+    icon: CalendarDays,
+    group: "System",
+    shortcut: "G C",
+  },
+  {
+    id: "settings",
+    label: "Settings",
+    shortLabel: "Settings",
+    href: "/settings",
+    icon: Settings,
+    group: "System",
+  },
+];

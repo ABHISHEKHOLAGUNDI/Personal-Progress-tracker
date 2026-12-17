@@ -1,0 +1,18 @@
+{
+  "name": "PERSONAL OS",
+  "short_name": "PersonalOS",
+  "description": "Complete Student, Developer, Career & Fitness Management Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080b",
+  "theme_color": "#a3e635",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
